@@ -1,0 +1,78 @@
+body {
+display: flex;
+justify-content: center;
+}
+
+
+.gallery-container {
+width: 90%;
+max-width: 900px;
+margin-top: 30px;
+background: white;
+padding: 20px;
+border-radius: 12px;
+box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+
+h2 {
+text-align: center;
+margin-bottom: 20px;
+color: #444;
+}
+
+
+.gallery {
+display: grid;
+grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+gap: 15px;
+}
+
+
+.gallery img {
+width: 100%;
+height: 160px;
+object-fit: cover;
+border-radius: 10px;
+cursor: pointer;
+transition: transform 0.3s ease, box-shadow 0.3s;
+background: #eee;
+}
+
+
+gallery img:hover {
+transform: scale(1.05);
+box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+
+/* Modal */
+.modal {
+display: none;
+position: fixed;
+top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+background: rgba(0,0,0,0.7);
+justify-content: center;
+align-items: center;
+z-index: 1000;
+}
+
+
+.modal-content {
+width: 60%;
+max-width: 500px;
+border-radius: 10px;
+}
+
+
+.close {
+position: absolute;
+top: 20px;
+right: 30px;
+font-size: 30px;
+color: white;
+cursor: pointer;
+}

@@ -1,0 +1,51 @@
+body {
+border-radius: 5px;
+}
+
+
+button {
+padding: 8px 12px;
+cursor: pointer;
+border: none;
+background: #2193b0;
+color: #fff;
+border-radius: 5px;
+transition: 0.2s;
+}
+
+
+button:hover {
+background: #176d80;
+}
+
+
+#taskList {
+margin-top: 20px;
+padding: 0;
+list-style: none;
+}
+
+
+.taskItem {
+background: #f7f7f7;
+margin-bottom: 10px;
+padding: 10px;
+border-radius: 5px;
+display: flex;
+justify-content: space-between;
+align-items: center;
+border-left: 4px solid #2193b0;
+}
+
+
+.btns button {
+margin-left: 5px;
+font-size: 12px;
+background: #555;
+padding: 5px 8px;
+}
+
+
+.btns button:hover {
+background: #333;
+}
